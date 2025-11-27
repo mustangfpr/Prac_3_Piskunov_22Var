@@ -1,0 +1,21 @@
+# Пример 2: применить MOD к двум элементам массива по другим адресам
+# Исходные значения предполагаются в mem[20] и mem[21],
+# результат запишем в mem[120] и mem[121].
+
+# i = 0 (адрес 20 -> 120)
+LOAD_MEM,20
+STORE_MEM,220
+LOAD_CONST,107
+LOAD_MEM,220
+STORE_MEM,120
+LOAD_CONST,107
+MOD,120
+
+# i = 1 (адрес 21 -> 121)
+LOAD_MEM,21
+STORE_MEM,220
+LOAD_CONST,107
+LOAD_MEM,220
+STORE_MEM,121
+LOAD_CONST,107
+MOD,121
